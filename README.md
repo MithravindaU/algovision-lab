@@ -1,169 +1,113 @@
-# AlgoVision Lab 🌌📊
+# AlgoVision Lab 🔎
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Algorithms](https://img.shields.io/badge/Algorithms-Visualization-blueviolet?style=for-the-badge)
-![Data Structures](https://img.shields.io/badge/Data-Structures-important?style=for-the-badge)
+**An interactive algorithm visualization lab for exploring how sorting algorithms transform data, one operation at a time.**
 
-## 🚀 Overview
+AlgoVision Lab uses Python and Matplotlib to visualize sorting behavior, accept custom input arrays, and compare Bubble Sort and Selection Sort through animated representations and runtime measurements.
 
-AlgoVision Lab is an interactive sorting algorithm visualization tool that demonstrates how different sorting techniques organize data step by step.
+## ✨ Features
 
-The project allows users to enter custom datasets, visualize sorting operations in real time, and compare the execution behavior of multiple algorithms through animated graphical representations.
+- **Animated sorting:** Observe sorting operations through dynamic bar-chart visualizations.
+- **Custom datasets:** Experiment with user-defined arrays.
+- **Algorithm comparison:** Compare Bubble Sort and Selection Sort on the same input.
+- **Adjustable animation speed:** Control how quickly sorting steps are displayed.
+- **Runtime measurement:** Observe execution times and explore differences in algorithm behavior.
+- **Step-by-step learning:** Connect algorithm logic with the changes made to the data.
 
----
+## 🧮 Algorithms
 
-## 🧠 Technologies Used
+| Algorithm | Best case | Average case | Worst case | Extra space |
+|---|---:|---:|---:|---:|
+| Bubble Sort* | O(n) | O(n²) | O(n²) | O(1) |
+| Selection Sort | O(n²) | O(n²) | O(n²) | O(1) |
 
-- Python
-- Matplotlib
-- Time Module
-- IPython Display
+\*Bubble Sort achieves O(n) best-case time when implemented with an early-exit check for an already sorted array.
 
----
+## 🛠️ Tech Stack
 
-## 📊 Features
+- **Python:** Algorithm implementation and execution
+- **Matplotlib:** Animated visualizations
+- **IPython:** Interactive notebook display
+- **Jupyter Notebook:** Experimentation and execution
 
-- Real-time sorting visualization
-- Bubble Sort implementation
-- Selection Sort implementation
-- Side-by-side algorithm comparison
-- User-defined input arrays
-- Adjustable animation speed
-- Runtime benchmarking
-- Dynamic bar-chart rendering
+## 🚀 Getting Started
 
----
+### Prerequisites
 
-## 🔍 Algorithms Included
+- Python 3
+- Jupyter Notebook or Google Colab
 
-### Bubble Sort
-A comparison-based sorting algorithm that repeatedly swaps adjacent elements until the array becomes sorted.
+### Run locally
 
-### Selection Sort
-A sorting algorithm that repeatedly selects the smallest element and places it in its correct position.
+1. Clone the repository:
 
----
+   ```bash
+   git clone https://github.com/MithravindaU/algovision-lab.git
+   cd algovision-lab
+   ```
 
-## ⚡ How It Works
+2. Install the required dependencies:
 
-User enters numbers
+   ```bash
+   pip install matplotlib ipython notebook
+   ```
 
-↓
+   Install any additional packages imported by the notebooks if required.
 
-User selects animation speed
+3. Launch Jupyter:
 
-↓
+   ```bash
+   jupyter notebook
+   ```
 
-Copies of the array are created
+4. Open a notebook and run its cells in order.
 
-↓
+   Start with `Bubble_Sort_Visualizer_v1.ipynb` or `Bubble_Sort_Visualizer_v2 final.ipynb`.
 
-Bubble Sort and Selection Sort process independently
+Alternatively, upload a notebook to Google Colab and execute it there.
 
-↓
+## 🧪 Example
 
-Each sorting step is recorded
+Input:
 
-↓
-
-Matplotlib animates the sorting process
-
-↓
-
-Execution times are displayed and compared
-
----
-
-## 💬 Example Workflow
-
-### Input
-
-```txt
-8,5,2,9,1
+```python
+[8, 5, 2, 9, 1]
 ```
 
-### Animation
+Expected sorted output:
 
-```txt
-[8,5,2,9,1]
-↓
-[5,8,2,9,1]
-↓
-[5,2,8,9,1]
-↓
-...
-↓
-[1,2,5,8,9]
+```python
+[1, 2, 5, 8, 9]
 ```
 
-### Output
+During execution, the visualization illustrates how values move toward their sorted positions.
 
-```txt
-Bubble Sort Time: 0.0004 s
-Selection Sort Time: 0.0002 s
-```
+## 🎯 Learning Objectives
 
----
+- Understand sorting algorithms beyond pseudocode.
+- Observe comparisons and data movement.
+- Explore differences between algorithmic complexity and measured runtime.
+- Practice Python programming and computational thinking.
 
-## 🌌 Core Concepts Demonstrated
+## 🗺️ Roadmap
 
-| Concept | Purpose |
-|----------|----------|
-| Sorting Algorithms | Data organization |
-| Algorithm Visualization | Learning algorithm behavior |
-| Runtime Benchmarking | Performance comparison |
-| Data Structures | Array manipulation |
-| Animation Systems | Dynamic rendering |
-| Algorithm Analysis | Understanding efficiency |
-
----
-
-## 📘 Key Learnings
-
-- Sorting algorithm implementation
-- Algorithm visualization techniques
-- Runtime performance measurement
-- Data structure manipulation
-- Matplotlib animation workflows
-- Comparative algorithm analysis
-
----
-
-## 🔥 Why This Project Matters
-
-Understanding how algorithms work internally is often more valuable than simply using them.
-
-This project helps visualize:
-
-- Sorting processes
-- Data movement
-- Algorithm behavior
-- Performance differences
-- Computational thinking
-
-These concepts form the foundation of:
-
-- Software Engineering
-- Data Structures & Algorithms
-- Competitive Programming
-- Computer Science Education
-
----
-
-## 🔮 Future Improvements
-
-- Merge Sort visualization
-- Quick Sort visualization
-- Binary Search visualization
-- Complexity comparison dashboard
-- Pathfinding algorithm simulations
-- Color-based swap indicators
-- Interactive GUI
-- Dark mode support
-- Sound effects
-
----
+- [ ] Add Merge Sort and Quick Sort visualizations.
+- [ ] Add Binary Search visualization.
+- [ ] Display comparison and swap counters.
+- [ ] Support multiple input patterns for benchmarking.
+- [ ] Improve controls for stepping through and replaying operations.
+- [ ] Add a complexity comparison dashboard.
+- [ ] Explore a standalone interactive web interface.
 
 ## 👩‍💻 Author
 
-Mithravinda U
+**Mithravinda U**
+
+GitHub: [@MithravindaU](https://github.com/MithravindaU)
+
+## 📄 License
+
+No license is specified here. Add an appropriate open-source license to the repository if you intend to permit reuse and redistribution.
+
+---
+
+*Built as a learning project exploring algorithm visualization, Python, and performance analysis.*
